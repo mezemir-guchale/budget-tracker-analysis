@@ -1,0 +1,31 @@
+data:
+  raw_path: "data/raw/expenses.csv"
+  processed_path: "data/processed/expenses_processed.csv"
+  random_state: 42
+  n_records: 5000
+  date_range:
+    start: "2023-01-01"
+    end: "2024-12-31"
+
+categories:
+  - Housing
+  - Food & Groceries
+  - Transportation
+  - Utilities
+  - Healthcare
+  - Entertainment
+  - Shopping
+  - Education
+  - Insurance
+  - Savings & Investments
+  - Personal Care
+  - Miscellaneous
+
+analysis:
+  monthly_budget: 4500
+  savings_goal_pct: 0.20
+  alert_threshold_pct: 0.90
+
+paths:
+  reports: "reports/"
+  figures: "reports/figures/"
